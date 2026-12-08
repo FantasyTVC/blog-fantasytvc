@@ -1,39 +1,51 @@
-name: TVC - Prueba de sincronizacion Sleeper
+name: TVC - Sincronizacion Sleeper 2026
 
 on:
   workflow_dispatch:
-  # Activar después de validar la prueba manual:
+  # Descomentar cuando quieras automatizar martes y miércoles a las 08:17 AM CDMX (14:17 UTC):
   # schedule:
-  #   - cron: '17 8 * * 2'
-  #     timezone: 'America/Mexico_City'
-  #   - cron: '17 8 * * 3'
-  #     timezone: 'America/Mexico_City'
+  #   - cron: '17 14 * * 2'
+  #   - cron: '17 14 * * 3'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: tvc-sleeper-preview
+  group: tvc-sleeper-sync
   cancel-in-progress: false
 
 jobs:
-  sync-preview:
+  sync-sleeper:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v4
+
       - name: Instalar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Consultar y validar Sleeper
-        run: python scripts/sync_sleeper.py --output data/preview
-      - name: Guardar resultado de prueba (no publica)
+
+      - name: Consultar y validar Sleeper 2026
+        run: python scripts/sync_sleeper.py --output data/sleeper_2026.json --cache data/players_nfl_cache.json
+
+      - name: Guardar respaldo en Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: tvc-sleeper-preview
-          path: data/preview/sleeper_2026_preview.json
+          name: sleeper-2026-json
+          path: data/sleeper_2026.json
           if-no-files-found: error
           retention-days: 14
 
+      - name: Publicar data/sleeper_2026.json si hubo cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sleeper_2026.json
+          if git diff --staged --quiet; then
+            echo "Sin cambios en data/sleeper_2026.json"
+          else
+            git commit -m "chore(data): actualizar resultados Sleeper 2026"
+            git push
+          fi
