@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunicado Oficial: Cierre Semana 14 y Playoffs 2026 | Liga Fantasy TVC Deportes</title>
+  <style>
+    :root {
+      --bg-dark: #0b1120;
+      --bg-card: #131c31;
+      --bg-card-alt: #18233c;
+      --gold: #f5b82e;
+      --gold-soft: rgba(245, 184, 46, 0.14);
+      --nfl-blue: #013369;
+      --nfl-red: #d50a0a;
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --crimson: #ef4444;
+      --crimson-soft: rgba(239, 68, 68, 0.15);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #26334d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #070b14;
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+
+    .article-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      background-color: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Header Banner */
+    .hero-header {
+      background: linear-gradient(135deg, #01254d 0%, #0b1120 65%, #1a1508 100%);
+      border-bottom: 3px solid var(--gold);
+      padding: 36px 32px;
+      position: relative;
+    }
+
+    .badge-official {
+      display: inline-block;
+      background-color: var(--gold);
+      color: #0b1120;
+      font-weight: 800;
+      font-size: 0.75rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    .hero-header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .hero-header p.subtitle {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      max-width: 760px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .meta-bar span strong {
+      color: var(--gold);
+    }
+
+    /* Main Content */
+    .content-body {
+      padding: 32px;
+    }
+
+    .intro-text {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      margin-bottom: 32px;
+      background-color: var(--bg-card);
+      padding: 20px 24px;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+    }
+
+    h2.section-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 36px 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2.section-title::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 22px;
+      background-color: var(--gold);
+      border-radius: 3px;
+    }
+
+    /* Matchups Grid */
+    .matchups-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .matchup-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .team-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.95rem;
+    }
+
+    .team-row.winner {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .team-row.loser {
+      color: var(--text-muted);
+    }
+
+    .team-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .manager-handle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .score-pill {
+      font-variant-numeric: tabular-nums;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+
+    .winner .score-pill {
+      background-color: var(--emerald-soft);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .loser .score-pill {
+      background-color: rgba(148, 163, 184, 0.08);
+      color: var(--text-muted);
+    }
+
+    /* Tiebreakers Cards */
+    .tiebreaker-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .tb-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+
+    .tb-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .tb-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--gold);
+    }
+
+    .tb-rule-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      background-color: var(--gold-soft);
+      color: var(--gold);
+      padding: 3px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(245, 184, 46, 0.3);
+    }
+
+    .tb-card p {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+
+    /* Standings Table */
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 32px;
+    }
+
+    table.standings-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    table.standings-table thead {
+      background-color: #162038;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.8px;
+    }
+
+    table.standings-table th,
+    table.standings-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    table.standings-table tbody tr {
+      background-color: var(--bg-card);
+    }
+
+    table.standings-table tbody tr:nth-child(even) {
+      background-color: var(--bg-card-alt);
+    }
+
+    table.standings-table tbody tr.eliminated-row {
+      opacity: 0.78;
+    }
+
+    .seed-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 26px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.82rem;
+    }
+
+    .seed-div {
+      background-color: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(245, 184, 46, 0.45);
+    }
+
+    .seed-wc {
+      background-color: var(--emerald-soft);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .seed-out {
+      background-color: rgba(148, 163, 184, 0.12);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 5px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .status-div {
+      background-color: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    .status-wc {
+      background-color: var(--emerald-soft);
+      color: #34d399;
+    }
+
+    .status-out {
+      background-color: var(--crimson-soft);
+      color: #f87171;
+    }
+
+    .criterio-sub {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Bracket Grid */
+    .bracket-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .bracket-card {
+      background: linear-gradient(180deg, #16223b 0%, #11192c 100%);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .bracket-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bracket-team {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .bracket-team + .bracket-team {
+      border-top: 1px dashed var(--border);
+    }
+
+    .bracket-seed {
+      color: var(--gold);
+      font-weight: 800;
+      margin-right: 6px;
+    }
+
+    .consolation-box {
+      background-color: rgba(1, 51, 105, 0.25);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+
+    .consolation-box h3 {
+      font-size: 1.05rem;
+      color: #93c5fd;
+      margin-bottom: 8px;
+    }
+
+    .consolation-box p {
+      font-size: 0.94rem;
+      color: #dbeafe;
+    }
+
+    /* Footer */
+    .article-footer {
+      background-color: #080d18;
+      border-top: 1px solid var(--border);
+      padding: 22px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .article-footer strong {
+      color: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      .hero-header {
+        padding: 26px 20px;
+      }
+      .hero-header h1 {
+        font-size: 1.55rem;
+      }
+      .content-body {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="article-wrapper">
+    <!-- Encabezado -->
+    <header class="hero-header">
+      <span class="badge-official">Comunicado Oficial • Comisión TVC</span>
+      <h1>Cierre de Temporada Regular 2026 y Siembra Oficial de Playoffs</h1>
+      <p class="subtitle">Resultados definitivos de la Semana 14, resolución reglamentaria de desempates y cruces de postemporada de la Liga Fantasy TVC Deportes.</p>
+      <div class="meta-bar">
+        <span><strong>Competencia:</strong> Liga Fantasy TVC Deportes 2026</span>
+        <span><strong>Instancia:</strong> Cierre Semana 14</span>
+        <span><strong>Formato:</strong> 8 Clasificados (3 Campeones Divisionales + 5 Comodines)</span>
+      </div>
+    </header>
+
+    <div class="content-body">
+      <p class="intro-text">
+        La Comisión de la <strong>Liga Fantasy TVC Deportes</strong> hace oficiales los resultados finales de la Semana 14, la aplicación de los criterios de desempate divisionales e interdivisionales establecidos en el Reglamento de la Liga y la conformación definitiva del cuadro de Playoffs de la temporada 2026.
+      </p>
+
+      <!-- Sección 1: Resultados Semana 14 -->
+      <h2 class="section-title">Resultados Oficiales — Semana 14</h2>
+      <div class="matchups-grid">
+        <div class="matchup-card">
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Zorritos</span>
+              <span class="manager-handle">@DonTiba789 • (10-4)</span>
+            </div>
+            <span class="score-pill">104.19</span>
+          </div>
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Team Seahawkmania</span>
+              <span class="manager-handle">@Seahawkmania • (4-10)</span>
+            </div>
+            <span class="score-pill">137.34</span>
+          </div>
+        </div>
+
+        <div class="matchup-card">
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Garrobos de Hierro</span>
+              <span class="manager-handle">@Rockdrigo • (11-3)</span>
+            </div>
+            <span class="score-pill">181.97</span>
+          </div>
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Iron chef Dynasty</span>
+              <span class="manager-handle">@BetOrLo • (8-6)</span>
+            </div>
+            <span class="score-pill">189.55</span>
+          </div>
+        </div>
+
+        <div class="matchup-card">
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Espejitos FFT</span>
+              <span class="manager-handle">@Julio77 • (9-5)</span>
+            </div>
+            <span class="score-pill">117.97</span>
+          </div>
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Tumbapatos FFC</span>
+              <span class="manager-handle">@PacoZacarias • (6-8)</span>
+            </div>
+            <span class="score-pill">140.20</span>
+          </div>
+        </div>
+
+        <div class="matchup-card">
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Reconstrucfines Tabasco</span>
+              <span class="manager-handle">@JavierPerez • (5-9)</span>
+            </div>
+            <span class="score-pill">61.46</span>
+          </div>
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Backfield Penetration</span>
+              <span class="manager-handle">@sammygn • (9-5)</span>
+            </div>
+            <span class="score-pill">126.71</span>
+          </div>
+        </div>
+
+        <div class="matchup-card">
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Bulleggs, The Champ's</span>
+              <span class="manager-handle">@Parish • (2-12)</span>
+            </div>
+            <span class="score-pill">155.80</span>
+          </div>
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Los KiKiRi-Bills 🐗🐓</span>
+              <span class="manager-handle">@edwinab11 • (7-7)</span>
+            </div>
+            <span class="score-pill">196.44</span>
+          </div>
+        </div>
+
+        <div class="matchup-card">
+          <div class="team-row winner">
+            <div class="team-info">
+              <span>Los Medulas</span>
+              <span class="manager-handle">@JJBB • (7-7)</span>
+            </div>
+            <span class="score-pill">203.76</span>
+          </div>
+          <div class="team-row loser">
+            <div class="team-info">
+              <span>Hijos del salario minimo</span>
+              <span class="manager-handle">@NegroCancino55 • (6-8)</span>
+            </div>
+            <span class="score-pill">113.52</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección 2: Desempates -->
+      <h2 class="section-title">Resolución de Empates y Campeones Divisionales</h2>
+      <div class="tiebreaker-list">
+        <div class="tb-card">
+          <div class="tb-header">
+            <span class="tb-title">División 1 (Div. Gerardo) — Liderato Absoluto</span>
+            <span class="tb-rule-tag">Sin Empate • Récord 11-3-0</span>
+          </div>
+          <p>
+            <strong>Garrobos de Hierro</strong> (<code>11-3-0</code>, <code>2565.43 PF</code>) asegura de manera directa el campeonato de la División 1 y el sembrado <strong>#1</strong> general al poseer el mejor récord de toda la competencia.
+          </p>
+        </div>
+
+        <div class="tb-card">
+          <div class="tb-header">
+            <span class="tb-title">División 2 (Div. Luis) — Empate en la Cima (9-5-0)</span>
+            <span class="tb-rule-tag">2° Criterio Divisional: Récord en División</span>
+          </div>
+          <p>
+            <strong>Backfield Penetration</strong> y <strong>Espejitos FFT</strong> igualaron con marca de <code>9-5-0</code>. Tras dividir su serie anual (<code>1-1</code> en enfrentamiento directo), se aplicó el segundo criterio divisional: <strong>Backfield Penetration (5-1)</strong> supera a <strong>Espejitos FFT (4-2)</strong> en juegos divisionales, coronándose campeón de la División 2 (<strong>Seed #2</strong>) y enviando a Espejitos FFT al cuadro de comodines (<strong>Seed #5</strong>).
+          </p>
+        </div>
+
+        <div class="tb-card">
+          <div class="tb-header">
+            <span class="tb-title">División 3 (Div. Alberto) — Empate en la Cima (7-7-0)</span>
+            <span class="tb-rule-tag">1° Criterio Divisional: Enfrentamiento Directo</span>
+          </div>
+          <p>
+            <strong>Los Medulas</strong> y <strong>Los KiKiRi-Bills</strong> finalizaron empatados con récord de <code>7-7-0</code>. Conforme al primer criterio de desempate divisional, <strong>Los Medulas (2-0)</strong> se adjudica el título divisional y el sembrado <strong>#3</strong> tras barrer la serie particular sobre Los KiKiRi-Bills (<code>0-2</code>), quienes clasifican como comodín (<strong>Seed #7</strong>).
+          </p>
+        </div>
+
+        <div class="tb-card">
+          <div class="tb-header">
+            <span class="tb-title">Comodín #5 (Seed #8) — Empate Interdivisional (6-8-0)</span>
+            <span class="tb-rule-tag">1° Criterio Interdivisional: Enfrentamiento Directo</span>
+          </div>
+          <p>
+            <strong>Tumbapatos FFC</strong> (Div. Luis) e <strong>Hijos del salario minimo</strong> (Div. Alberto) cerraron empatados con marca de <code>6-8-0</code> por el último boleto disponible. Al tratarse de equipos de distintas divisiones, el primer criterio (enfrentamiento directo) favorece a <strong>Tumbapatos FFC (1-0)</strong> sobre Hijos del salario minimo (<code>0-1</code>), otorgándole el sembrado <strong>#8</strong> a pesar de la diferencia en puntos totales (<code>1962.48</code> vs <code>2092.27 PF</code>).
+          </p>
+        </div>
+      </div>
+
+      <!-- Sección 3: Tabla de Posiciones -->
+      <h2 class="section-title">Tabla General y Siembra Oficial de Playoffs</h2>
+      <div class="table-responsive">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th>Seed</th>
+              <th>Equipo / Manager</th>
+              <th>División</th>
+              <th>Récord</th>
+              <th>PF Total</th>
+              <th>Estatus / Criterio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="seed-badge seed-div">#1</span></td>
+              <td><strong>Garrobos de Hierro</strong><span class="criterio-sub">@Rockdrigo</span></td>
+              <td>Div. Gerardo</td>
+              <td><strong>11-3-0</strong></td>
+              <td>2565.43</td>
+              <td><span class="status-pill status-div">Campeón Div. Gerardo</span><span class="criterio-sub">Líder General</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-div">#2</span></td>
+              <td><strong>Backfield Penetration</strong><span class="criterio-sub">@sammygn</span></td>
+              <td>Div. Luis</td>
+              <td><strong>9-5-0</strong></td>
+              <td>1894.79</td>
+              <td><span class="status-pill status-div">Campeón Div. Luis</span><span class="criterio-sub">Récord Div. (5-1 vs 4-2)</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-div">#3</span></td>
+              <td><strong>Los Medulas</strong><span class="criterio-sub">@JJBB</span></td>
+              <td>Div. Alberto</td>
+              <td><strong>7-7-0</strong></td>
+              <td>1900.38</td>
+              <td><span class="status-pill status-div">Campeón Div. Alberto</span><span class="criterio-sub">Desempate H2H (2-0)</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-wc">#4</span></td>
+              <td><strong>Zorritos</strong><span class="criterio-sub">@DonTiba789</span></td>
+              <td>Div. Gerardo</td>
+              <td><strong>10-4-0</strong></td>
+              <td>2177.14</td>
+              <td><span class="status-pill status-wc">Comodín #1</span><span class="criterio-sub">Comodín por Récord</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-wc">#5</span></td>
+              <td><strong>Espejitos FFT</strong><span class="criterio-sub">@Julio77</span></td>
+              <td>Div. Luis</td>
+              <td><strong>9-5-0</strong></td>
+              <td>1992.24</td>
+              <td><span class="status-pill status-wc">Comodín #2</span><span class="criterio-sub">Comodín por Récord</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-wc">#6</span></td>
+              <td><strong>Iron chef Dynasty</strong><span class="criterio-sub">@BetOrLo</span></td>
+              <td>Div. Gerardo</td>
+              <td><strong>8-6-0</strong></td>
+              <td>2072.18</td>
+              <td><span class="status-pill status-wc">Comodín #3</span><span class="criterio-sub">Comodín por Récord</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-wc">#7</span></td>
+              <td><strong>Los KiKiRi-Bills 🐗🐓</strong><span class="criterio-sub">@edwinab11</span></td>
+              <td>Div. Alberto</td>
+              <td><strong>7-7-0</strong></td>
+              <td>2033.04</td>
+              <td><span class="status-pill status-wc">Comodín #4</span><span class="criterio-sub">Comodín por Récord</span></td>
+            </tr>
+            <tr>
+              <td><span class="seed-badge seed-wc">#8</span></td>
+              <td><strong>Tumbapatos FFC</strong><span class="criterio-sub">@PacoZacarias</span></td>
+              <td>Div. Luis</td>
+              <td><strong>6-8-0</strong></td>
+              <td>1962.48</td>
+              <td><span class="status-pill status-wc">Comodín #5</span><span class="criterio-sub">Desempate H2H (1-0)</span></td>
+            </tr>
+            <tr class="eliminated-row">
+              <td><span class="seed-badge seed-out">#9</span></td>
+              <td><strong>Hijos del salario minimo</strong><span class="criterio-sub">@NegroCancino55</span></td>
+              <td>Div. Alberto</td>
+              <td>6-8-0</td>
+              <td>2092.27</td>
+              <td><span class="status-pill status-out">Eliminado</span><span class="criterio-sub">Fuera • Desempate H2H (0-1)</span></td>
+            </tr>
+            <tr class="eliminated-row">
+              <td><span class="seed-badge seed-out">#10</span></td>
+              <td><strong>Reconstrucfines Tabasco</strong><span class="criterio-sub">@JavierPerez</span></td>
+              <td>Div. Luis</td>
+              <td>5-9-0</td>
+              <td>1825.11</td>
+              <td><span class="status-pill status-out">Eliminado</span><span class="criterio-sub">Fuera de Postemporada</span></td>
+            </tr>
+            <tr class="eliminated-row">
+              <td><span class="seed-badge seed-out">#11</span></td>
+              <td><strong>Seahawkmania</strong><span class="criterio-sub">@Seahawkmania</span></td>
+              <td>Div. Gerardo</td>
+              <td>4-10-0</td>
+              <td>1641.10</td>
+              <td><span class="status-pill status-out">Eliminado</span><span class="criterio-sub">Fuera de Postemporada</span></td>
+            </tr>
+            <tr class="eliminated-row">
+              <td><span class="seed-badge seed-out">#12</span></td>
+              <td><strong>Bulleggs, The Champ's</strong><span class="criterio-sub">@Parish</span></td>
+              <td>Div. Alberto</td>
+              <td>2-12-0</td>
+              <td>1569.01</td>
+              <td><span class="status-pill status-out">Eliminado</span><span class="criterio-sub">Fuera de Postemporada</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Sección 4: Cruces de Playoffs -->
+      <h2 class="section-title">Cruces de Primera Ronda (Cuartos de Final — Semana 15)</h2>
+      <p style="font-size: 0.94rem; color: var(--text-muted); margin-bottom: 16px;">
+        De acuerdo con el formato cruzado del reglamento, los enfrentamientos se disputan ordenando al mejor sembrado contra el peor sembrado, aplicando <strong>re-siembra obligatoria en cada ronda</strong>:
+      </p>
+
+      <div class="bracket-grid">
+        <div class="bracket-card">
+          <div class="bracket-label">Cuartos de Final • Llave 1</div>
+          <div class="bracket-team"><span><span class="bracket-seed">#1</span>Garrobos de Hierro</span><span>11-3</span></div>
+          <div class="bracket-team"><span><span class="bracket-seed">#8</span>Tumbapatos FFC</span><span>6-8</span></div>
+        </div>
+
+        <div class="bracket-card">
+          <div class="bracket-label">Cuartos de Final • Llave 2</div>
+          <div class="bracket-team"><span><span class="bracket-seed">#2</span>Backfield Penetration</span><span>9-5</span></div>
+          <div class="bracket-team"><span><span class="bracket-seed">#7</span>Los KiKiRi-Bills</span><span>7-7</span></div>
+        </div>
+
+        <div class="bracket-card">
+          <div class="bracket-label">Cuartos de Final • Llave 3</div>
+          <div class="bracket-team"><span><span class="bracket-seed">#3</span>Los Medulas</span><span>7-7</span></div>
+          <div class="bracket-team"><span><span class="bracket-seed">#6</span>Iron chef Dynasty</span><span>8-6</span></div>
+        </div>
+
+        <div class="bracket-card">
+          <div class="bracket-label">Cuartos de Final • Llave 4</div>
+          <div class="bracket-team"><span><span class="bracket-seed">#4</span>Zorritos</span><span>10-4</span></div>
+          <div class="bracket-team"><span><span class="bracket-seed">#5</span>Espejitos FFT</span><span>9-5</span></div>
+        </div>
+      </div>
+
+      <div class="consolation-box">
+        <h3>Torneo de Consolación 2026 (Bolsa de +20% WAAB)</h3>
+        <p>
+          Los cuatro equipos que finalizaron fuera de puestos de Playoffs (<strong>#9 Hijos del salario minimo</strong>, <strong>#10 Reconstrucfines Tabasco</strong>, <strong>#11 Seahawkmania</strong> y <strong>#12 Bulleggs, The Champ's</strong>) disputarán el Torneo de Consolación. El equipo ganador obtendrá una bolsa adicional del <strong>20% de presupuesto WAAB</strong> para utilizar en la temporada 2027.
+        </p>
+      </div>
+    </div>
+
+    <footer class="article-footer">
+      <span>Atentamente, <strong>La Comisión — Liga Fantasy TVC Deportes</strong></span>
+      <span>Temporada Regular 2026 • Documento Oficial</span>
+    </footer>
+  </article>
+</body>
+</html>
